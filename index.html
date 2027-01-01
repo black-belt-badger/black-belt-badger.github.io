@@ -12,21 +12,21 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead shell">
     <a class="wordmark" href="./"><img src="./assets/bbb-emblem.png" width="32" height="32" alt="">Black Belt Badger</a>
-    <nav aria-label="Main"><a href="#projects">Projects</a><a href="#replay">15:03 replay</a><a href="#contribute">Contribute</a></nav>
+    <nav aria-label="Main"><a class="org-link" href="https://github.com/black-belt-badger">BBB on GitHub <span aria-hidden="true">↗</span></a></nav>
   </header>
   <main class="shell" id="main">
 
 <section class="hero">
   <div>
     <h1>Black Belt<br>Badger</h1>
-    <p>Haskell libraries for financial data and AI applications. We explore functional programming, domain-driven design and formal methods through examples you can run.</p>
-    <div class="actions"><a class="button" href="#projects">Explore the projects</a><a href="#replay">Try the 15:03 puzzle ↓</a></div>
+    <p>We build open-source Haskell libraries for financial data and AI applications. Try a recorded example here, use a library in your own project, or join us on GitHub to improve it.</p>
+    <div class="actions"><a class="button" href="https://github.com/orgs/black-belt-badger/repositories">Browse repositories on GitHub <span aria-hidden="true">↗</span></a><a href="#replay">Try the 15:03 replay <span aria-hidden="true">↓</span></a></div>
   </div>
   <figure><img src="./assets/bbb-emblem.png" width="460" height="460" alt="A black swan rests inside a green apple while a red blast breaks outside."></figure>
 </section>
 
 <section id="projects" class="catalogue" aria-labelledby="projects-title">
-  <div class="section-head"><h2 id="projects-title">Projects to try</h2><p>Start with a filing, a price stream or a reviewed tool call.</p></div>
+  <div class="section-head"><h2 id="projects-title">Libraries and tools</h2><p>Start with a filing, a price stream or a reviewed tool call.</p></div>
   <div class="families">
 <article class="family">
   <header><p class="meta">Financial filings</p><h3>SEC EDGAR</h3></header>
@@ -34,7 +34,8 @@
     <p class="question">Which filing did we find?</p>
     <p>With GHC 9.10.3 and Cabal, install the Demo. Run <code>sec-edgar-demo --summary</code> for dates and accession numbers from two recorded Starbucks 10-Ks.</p>
     <p class="limit">The offline sample covers those two filings.</p>
-    <p class="links"><a href="https://hackage.haskell.org/package/sec-edgar-demo-0.1.1.0">Install the SEC EDGAR Demo</a>
+    <p class="links"><a class="source" href="https://github.com/black-belt-badger/sec-edgar-api">SEC EDGAR library on GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://hackage.haskell.org/package/sec-edgar-demo-0.1.1.0">Install the SEC EDGAR Demo</a>
       <a href="https://github.com/black-belt-badger/sec-edgar-demo/issues">Report a finding<span class="sr-only"> for SEC EDGAR</span></a></p>
   </div>
 </article>
@@ -44,7 +45,8 @@
     <p class="question">What did the stream miss?</p>
     <p>With GHC 9.10.3 and Cabal, run <code>cabal update</code> on a fresh setup, install Demo 0.1.0.1, then run <code>alpaca-market-data-demo</code>.</p>
     <p class="limit">The synthetic replay needs no broker account. It leaves 15:03 unconfirmed.</p>
-    <p class="links"><a href="https://hackage.haskell.org/package/alpaca-market-data-demo-0.1.0.1">Install the Alpaca Demo</a>
+    <p class="links"><a class="source" href="https://github.com/black-belt-badger/alpaca-market-data-api">Alpaca Market Data library on GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://hackage.haskell.org/package/alpaca-market-data-demo-0.1.0.1">Install the Alpaca Demo</a>
       <a href="https://github.com/black-belt-badger/alpaca-market-data-demo/issues/6">Report a finding<span class="sr-only"> for Alpaca Market Data</span></a></p>
   </div>
 </article>
@@ -54,7 +56,8 @@
     <p class="question">What did the operator approve?</p>
     <p>Follow the local Triage walkthrough with GHC 9.10.3, Cabal 3.16.1.0 and Python 3.11+ with SQLite. The operator reviews a ticket revision before assignment and can check the persisted receipt.</p>
     <p class="limit">The walkthrough uses synthetic tickets. It cannot guarantee what a remote tool will do.</p>
-    <p class="links"><a href="https://github.com/black-belt-badger/hekate/tree/main/examples/triage#try-it">Follow the Triage walkthrough</a>
+    <p class="links"><a class="source" href="https://github.com/black-belt-badger/hekate">Hekate source on GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/black-belt-badger/hekate/tree/main/examples/triage#try-it">Follow the Triage walkthrough</a>
       <a href="https://github.com/black-belt-badger/hekate/issues">Report a finding<span class="sr-only"> for Hekate</span></a></p>
   </div>
 </article></div>
@@ -63,7 +66,7 @@
 <section class="puzzle" id="replay" aria-labelledby="replay-title">
   <div class="puzzle-copy">
     <p class="meta">Alpaca Market Data · Synthetic replay</p>
-    <h2 id="replay-title">What would you trust?</h2>
+    <h2 id="replay-title">The 15:03 replay</h2>
     <p>The connection drops after the 15:02 bar. The subscription comes back and AAPL prints a close of 243.25 at 15:04.</p>
     <p class="prompt">Can the chart show a confirmed close for 15:03?</p>
   </div>
@@ -94,14 +97,13 @@ alpaca-market-data-demo</code></pre>
 </section>
 
 <section id="contribute" class="contribute" aria-labelledby="contribute-title">
-  <h2 id="contribute-title">Bring a result</h2>
+  <h2 id="contribute-title">Contribute a finding</h2>
   <div><p>Run a small example and share the version, command, expected result and what you saw. A reproducible observation or a documentation correction is welcome.</p>
     <p class="links"><a href="https://github.com/black-belt-badger/alpaca-market-data-demo/issues/6">Report the Alpaca replay on Demo #6</a>
       <a href="https://github.com/black-belt-badger/black-belt-badger/blob/main/docs/maintainer-policy.md">Read the maintainer policy</a></p></div>
 </section>
 <footer class="site-footer">
-  <a href="https://github.com/black-belt-badger">Black Belt Badger on GitHub ↗</a>
-  <a href="https://github.com/orgs/black-belt-badger/projects/21/views/5">Roadmap ↗</a>
+  <a href="https://github.com/orgs/black-belt-badger/projects/21/views/5">Project roadmap on GitHub <span aria-hidden="true">↗</span></a>
 </footer>
 
   </main>

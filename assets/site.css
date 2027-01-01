@@ -122,3 +122,13 @@ summary { color: var(--console-accent); font-weight: 700; padding-block: .7rem; 
   .hero figure { display: none; }
   .contribute, .replay .family { grid-template-columns: 1fr; }
 }
+
+.org-link, .family .source { font-weight: 700; }
+.org-link { color: var(--ink); }
+.family .source { text-underline-offset: .25em; }
+#replay:target { outline: 3px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 510px) {
+  .masthead { flex-direction: row; align-items: center; gap: .45rem; flex-wrap: wrap; }
+  .actions { align-items: start; flex-direction: column; gap: .85rem; }
+  .family .links { align-items: start; flex-direction: column; }
+}
